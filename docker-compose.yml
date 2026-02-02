@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  tests:
+    build: .
+    volumes:
+      - ./allure-results:/app/allure-results
+    command: pytest tests/ -v --alluredir=allure-results
+
